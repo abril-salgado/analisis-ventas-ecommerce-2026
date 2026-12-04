@@ -26,7 +26,7 @@ Más allá de medir la facturación bruta, este análisis busca responder dos pr
 
 ## 📊 Vista Previa del Tablero
 
-![Dashboard Análisis E-commerce]
+[Dashboard Análisis E-commerce]
 
 ---
 
