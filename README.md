@@ -3,8 +3,7 @@
 Proyecto integral de análisis de datos enfocado en auditar el desempeño comercial y operativo de una tienda online a partir de un registro histórico de **1.000 pedidos**, transformando datos crudos en un tablero interactivo de toma de decisiones.
 
 🔗 **Tablero Interactivo (Looker Studio):** [Ver Dashboard]https://datastudio.google.com/u/0/reporting/b049a969-1ced-4362-8cda-bce0f3705bdd/page/mB0EG/edit)  
-📊 **Base de Datos y Limpieza (Google Sheets):** [Ver Planilla](https://docs.google.com/spreadsheets/d/16xebFRfPRyNx5ONZ95BAplLeXATUqIncmiSMSps9wak/edit?gid=1874349649#gid=1874349649)
-
+📊 **Base de Datos y Limpieza (Google Sheets):** [Ver Planilla](https://docs.google.com/spreadsheets/d/16xebFRfPRyNx5ONZ95BAplLeXATUqIncmiSMSps9wak/edit?gid=1874349649#gid=1874349649) 
 📄 **Documentación Completa del Proyecto:** [Leer Informe en PDF] Análisis de Ventas E-commerce — 2026
 
 ---
