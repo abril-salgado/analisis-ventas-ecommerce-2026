@@ -4,6 +4,7 @@ Proyecto integral de análisis de datos enfocado en auditar el desempeño comerc
 
 🔗 **Tablero Interactivo (Looker Studio):** [Ver Dashboard]https://datastudio.google.com/u/0/reporting/b049a969-1ced-4362-8cda-bce0f3705bdd/page/mB0EG/edit)  
 📊 **Base de Datos y Limpieza (Google Sheets):** [Ver Planilla](https://docs.google.com/spreadsheets/d/16xebFRfPRyNx5ONZ95BAplLeXATUqIncmiSMSps9wak/edit?gid=1874349649#gid=1874349649)
+
 📄 **Documentación Completa del Proyecto:** [Leer Informe en PDF] Análisis de Ventas E-commerce — 2026
 
 ---
@@ -24,7 +25,7 @@ Más allá de medir la facturación bruta, este análisis busca responder dos pr
 
 ## 📊 Vista Previa del Tablero
 
-![Dashboard Análisis E-commerce](./NOMBRE_DE_TU_CAPTURA.png)
+![Dashboard Análisis E-commerce]
 
 ---
 
